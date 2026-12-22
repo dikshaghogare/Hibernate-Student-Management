@@ -15,7 +15,7 @@ This project demonstrates Hibernate ORM integration with Java to perform Student
 
 ## 📂 Project Structure
 
-Hibernate-Student-Management/
+Hibernate-Student-Management
 │
 ├── Student.java
 ├── StudentMain.java
