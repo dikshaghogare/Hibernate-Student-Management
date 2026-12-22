@@ -15,19 +15,15 @@ This project demonstrates Hibernate ORM integration with Java to perform Student
 
 ## 📂 Project Structure
 
-```text
-Hibernate2/
+Hibernate-Student-Management/
 │
-├── src/main/java/
-│   └── com/hibernate/practice/
-│       ├── Student.java
-│       └── StudentMain.java
-│
-├── src/main/resources/
-│   └── hibernate.cfg.xml
-│
-└── pom.xml
-```
+├── Student.java
+├── StudentMain.java
+├── hibernate.cfg.xml
+└── README.md
+
+- `Student.java` and `StudentMain.java` – Java classes.
+- `hibernate.cfg.xml` – Hibernate configuration file.
 
 ## 🗄️ Database Setup
 
